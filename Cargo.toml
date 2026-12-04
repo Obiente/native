@@ -15,7 +15,7 @@ url = "2.5"
 pretty_assertions = "1.4"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Security_Cryptography",
     "Security_Cryptography_Core",
     "Storage",
